@@ -36,6 +36,15 @@ document.querySelectorAll(".reveal").forEach(el => revealObserver ? revealObserv
 
 const backTop = document.querySelector(".back-top");
 const progress = document.querySelector(".scroll-progress");
+const whatsapp = document.querySelector(".floating-whatsapp");
+const hero = document.querySelector(".hero");
+if (whatsapp && hero && "IntersectionObserver" in window) {
+  whatsapp.classList.add("hero-contact-deferred");
+  const heroObserver = new IntersectionObserver(([entry]) => {
+    whatsapp.classList.toggle("hero-passed", !entry.isIntersecting);
+  });
+  heroObserver.observe(hero);
+}
 window.addEventListener("scroll", () => {
   backTop?.classList.toggle("show", window.scrollY > 600);
   if (progress) {

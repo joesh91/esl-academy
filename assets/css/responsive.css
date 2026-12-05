@@ -44,3 +44,64 @@
   html { scroll-behavior:auto; }
   *,*::before,*::after { animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important; }
 }
+
+:root {
+  --shadow-sm: 0 10px 30px rgba(16,36,59,.07);
+  --shadow-lg: 0 24px 60px rgba(16,36,59,.14);
+  --radius: 22px;
+}
+
+html { scroll-padding-top: calc(var(--header-height) + 16px); }
+.header { box-shadow: 0 6px 24px rgba(16,36,59,.045); }
+.nav-links > a { transition: background-color .2s ease,color .2s ease,transform .2s ease; }
+.nav-links > a:hover { transform: translateY(-1px); }
+
+.hero { isolation: isolate; }
+.hero:before { opacity: .8; }
+.hero h1 { max-width: 13ch; text-wrap: balance; }
+.hero p { text-wrap: pretty; }
+.hero .growth-card-main { transform: rotate(0); }
+.growth-card { border-radius: 28px; }
+.growth-card-top { padding-bottom: 14px; border-bottom: 1px solid var(--border); }
+.growth-card-content { padding-top: 28px; }
+
+.trust-strip { background: linear-gradient(180deg,#fbfaf7 0%,#fff 100%); }
+.trust-item { transition: color .2s ease,background-color .2s ease; }
+.trust-item:hover { color: var(--navy); background: rgba(237,244,241,.48); }
+.section-heading h2 { text-wrap: balance; }
+.feature-card { position: relative; overflow: hidden; }
+.feature-card:after {
+  content: "";
+  position: absolute;
+  width: 140px;
+  height: 140px;
+  top: -76px;
+  right: -66px;
+  border: 1px solid rgba(47,120,107,.12);
+  border-radius: 50%;
+  box-shadow: 0 0 0 18px rgba(47,120,107,.025),0 0 0 38px rgba(47,120,107,.02);
+  pointer-events: none;
+}
+.journey-step { box-shadow: 0 6px 18px rgba(16,36,59,.035); }
+.accordion-item { box-shadow: 0 5px 16px rgba(16,36,59,.025); }
+.footer { background: linear-gradient(135deg,#0d2034 0%,#142c44 100%); }
+.floating-whatsapp.hero-contact-deferred {
+  opacity: 0;
+  pointer-events: none;
+  visibility: hidden;
+  transform: translateY(10px);
+  transition: opacity .2s ease,transform .2s ease;
+}
+.floating-whatsapp.hero-contact-deferred.hero-passed {
+  opacity: 1;
+  pointer-events: auto;
+  visibility: visible;
+  transform: none;
+}
+
+@media (max-width:768px) {
+  .hero { min-height: 0; }
+  .hero-layout { padding: 52px 0 60px; }
+  .hero h1 { max-width: 12ch; font-size: clamp(2.5rem,11vw,3.8rem); }
+  .hero .growth-card-main { transform: none; }
+}
