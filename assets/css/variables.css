@@ -1,0 +1,21 @@
+:root {
+  --navy: #0b1d35;
+  --blue: #2563eb;
+  --emerald: #10b981;
+  --gold: #e8bc65;
+  --ivory: #f8fafc;
+  --white: #fff;
+  --text: #172033;
+  --muted: #64748b;
+  --border: #e2e8f0;
+  --danger: #dc2626;
+  --warning: #d97706;
+  --font-sans: "Manrope", "Noto Sans Sinhala", sans-serif;
+  --font-serif: "Playfair Display", "Noto Serif Sinhala", serif;
+  --shadow-sm: 0 8px 24px rgba(11,29,53,.08);
+  --shadow-lg: 0 24px 60px rgba(11,29,53,.14);
+  --radius: 18px;
+  --radius-sm: 10px;
+  --container: 1180px;
+  --header-height: 78px;
+}

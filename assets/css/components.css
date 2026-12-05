@@ -1,0 +1,29 @@
+.btn { display:inline-flex; align-items:center; justify-content:center; gap:8px; min-height:48px; padding:12px 20px; border-radius:999px; border:1px solid transparent; font-weight:800; transition:.25s ease; }
+.btn-primary { background: var(--emerald); color:#07311f; box-shadow:0 10px 24px rgba(16,185,129,.22); }
+.btn-primary:hover { background:#20ca92; transform:translateY(-2px); }
+.btn-secondary { background:var(--white); color:var(--navy); border-color:var(--border); }
+.btn-outline { color:var(--white); border-color:rgba(255,255,255,.42); }
+.btn-small { min-height:40px; padding:8px 14px; }
+.card { background:var(--white); border:1px solid var(--border); border-radius:var(--radius); box-shadow:var(--shadow-sm); }
+.icon-box { width:48px;height:48px;border-radius:14px;display:grid;place-items:center;background:#ecfdf5;color:#087a55;font-size:1.25rem; }
+.badge { display:inline-flex; align-items:center; border-radius:999px; padding:5px 10px; background:#eef6ff; color:#1d4ed8; font-size:.78rem; font-weight:800; }
+.grid-2 { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:24px; }
+.grid-3 { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:24px; }
+.grid-4 { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:20px; }
+.feature-card { padding:28px; height:100%; transition:.25s ease; }
+.feature-card:hover { transform:translateY(-5px); box-shadow:var(--shadow-lg); }
+.feature-card h3 { margin:16px 0 8px; }
+.feature-card p { color:var(--muted); margin:0; }
+.course-card { overflow:hidden; }
+.course-card .course-cover { aspect-ratio:16/9; background:linear-gradient(135deg,#dbeafe,#ecfdf5); display:grid;place-items:center;color:var(--navy); font-size:3rem; }
+.course-card-body { padding:22px; }
+.course-card h3 { margin:8px 0; line-height:1.25; }
+.course-card p { color:var(--muted); }
+.filter-bar { display:flex;flex-wrap:wrap;gap:10px;margin-bottom:26px; }
+.filter-bar input, .filter-bar select { min-height:44px;border:1px solid var(--border);border-radius:10px;padding:8px 12px;background:white; }
+.empty-state { border:1px dashed var(--border);border-radius:var(--radius);padding:40px;text-align:center;color:var(--muted); }
+.accordion-item { border-bottom:1px solid var(--border); }
+.accordion-button { width:100%;border:0;background:none;padding:20px 0;text-align:left;font-weight:800;display:flex;justify-content:space-between; }
+.accordion-panel { max-height:0;overflow:hidden;transition:max-height .25s ease; }
+.accordion-panel.open { max-height:300px; }
+.accordion-panel p { color:var(--muted);padding-bottom:20px;margin:0; }

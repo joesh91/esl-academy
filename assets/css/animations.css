@@ -1,0 +1,4 @@
+.reveal { opacity:0;transform:translateY(18px);transition:opacity .65s ease,transform .65s ease; }
+.reveal.visible { opacity:1;transform:none; }
+.pulse { animation:pulse 2.4s infinite; }
+@keyframes pulse { 50%{box-shadow:0 0 0 12px rgba(37,211,102,0)} }
